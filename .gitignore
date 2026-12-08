@@ -1,0 +1,17 @@
+# 构建产物
+build/
+*.apk
+*.idsig
+*.zip
+
+# 签名与口令，绝不提交
+*.keystore
+*.jks
+keystore.properties
+local.properties
+
+# IDE / 系统
+.idea/
+.gradle/
+*.iml
+.DS_Store
