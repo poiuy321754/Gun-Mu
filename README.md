@@ -5,7 +5,7 @@
 没有广告 SDK、没有统计埋点、没有服务器，所有数据只存在手机本地。
 
 > 当前版本：**1.6.1**（versionCode 17）
-> 包名：`com.jzh.gunmu` · minSdk 24 · targetSdk 35
+> 包名：`com.jzh.gunmu`（与 1.6.0 及更早版本不同，属独立应用，需卸载旧版后安装）· minSdk 24 · targetSdk 35
 > 界面语言：简体中文 / 繁體中文（香港）/ 繁體中文（台灣）/ English / 日本語 / 한국어 / Français / Русский / Español（共 9 种）
 
 ---

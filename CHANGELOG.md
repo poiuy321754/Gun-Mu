@@ -1,5 +1,14 @@
 # 滚木 Gunmu 更新日志
 
+## v1.6.1 · versionCode 17
+
+### 变更
+- **包名由 `com.example.gunmu` 改为 `com.jzh.gunmu`**：这是一次身份变更，1.6.1 与 1.5.0 / 1.6.0 互为**两个独立应用**，无法互相覆盖升级；已安装旧版请先卸载再安装，旧版本地数据不会迁移
+- 移除 `INTERNET` 权限：应用在系统层面不再具备联网能力（代码本就没有网络请求）
+
+### 新增
+- 仓库文档：`LICENSE`（MIT）、`THIRD_PARTY_NOTICES.md`（ZXing Apache-2.0）、`.gitignore`、重写的 `README.md`（含权限说明表与构建步骤）
+
 ## v1.6.0 · versionCode 16
 
 ### 修复
