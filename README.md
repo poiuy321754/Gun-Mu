@@ -4,7 +4,7 @@
 
 没有广告 SDK、没有统计埋点、没有服务器，所有数据只存在手机本地。
 
-![滚木工具箱](banner-face.png)
+![滚木工具箱](Gunmu.jpg)
 
 > 当前版本：**1.8.0-beta4**（versionCode 23）
 > 包名：`com.jzh.gunmu`（与 1.6.0 及更早版本不同，属独立应用，需卸载旧版后安装）· minSdk 24 · targetSdk 35
